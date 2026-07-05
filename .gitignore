@@ -1,0 +1,35 @@
+.web
+.states
+# Base de datos
+*.db
+
+# Reflex
+.web/
+.states/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Entorno virtual
+venv/
+.venv/
+
+# Archivos de entorno
+.env
+.env.*
+
+# Modelos de IA
+models/
+*.gguf
+*.bin
+
+# Archivos temporales
+uploaded_files/
+
+# Assets externos (si no son parte del proyecto)
+assets/external/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
